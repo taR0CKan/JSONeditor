@@ -1,0 +1,84 @@
+{
+  "itemType": [
+    "Tile",
+    "Weapon",
+    "Object",
+    "Resource",
+    "Armor",
+    "Consumable",
+    "Trinket"
+  ],
+  "toolType": [
+    "None",
+    "Pick",
+    "Axe",
+    "Bucket"
+  ],
+  "MapObjectType": [
+    "None",
+    "PlaceObject",
+    "Bench",
+    "Tree"
+  ],
+  "TileBehaviour": [
+    "TheGround",
+    "Platform",
+    "Block",
+    "Stairs",
+    "Custom"
+  ],
+  "tags": [
+    "None",
+    "Custom",
+    "Material",
+    "Ore",
+    "Ingot",
+    "Gem",
+    "Plant",
+    "Seed",
+    "Flask",
+    "Food",
+    "Block",
+    "Currency",
+    "Weapon",
+    "Tool",
+    "Container",
+    "Armor",
+    "Helmet",
+    "Chest",
+    "Legs",
+    "Boots",
+    "Trinket",
+    "Pet",
+    "Transport",
+    "Light",
+    "LightTool",
+    "Rope",
+    "Decor"
+  ],
+  "EquipSlot": [
+    "None",
+    "Helmet",
+    "Chest",
+    "Legs",
+    "Boots",
+    "Trinket",
+    "Pet",
+    "Light",
+    "GrappleHook"
+  ],
+  "AttackType": [
+    "None",
+    "Melee",
+    "Ranged",
+    "Throw"
+  ],
+  "ProjectileType": [
+    "None",
+    "Arrow",
+    "Grenade",
+    "Bullet",
+    "Throw",
+    "Other"
+  ]
+}
